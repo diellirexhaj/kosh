@@ -1,0 +1,9 @@
+# Only needed to rebuild city/world.bin from PATENTA's map. The app itself does not use it.
+[package]
+name = "bake"
+version = "0.1.0"
+edition = "2021"
+[dependencies]
+patenta_core = { path = "../../../games/patenta/core" }
+serde_json = "1"
+[workspace]

@@ -1,0 +1,19 @@
+[package]
+name = "kosh"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Live 3D map, route planner and decision lab for city waste collection"
+
+[dependencies]
+axum = { version = "0.8", features = ["ws"] }
+tokio = { version = "1", features = ["rt-multi-thread", "net", "sync", "time", "io-util", "macros"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+rayon = "1"
+
+[profile.release]
+debug = 0
+[profile.dev]
+opt-level = 2
+[workspace]
